@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a23ec6d6.css",
+    "main.js": "/static/js/main.78d7551e.js",
+    "static/media/kle1.jpg": "/static/media/kle1.fb4836eff3eae7cd78b4.jpg",
+    "static/media/kle3.jpg": "/static/media/kle3.139fed70e2bfdfff731d.jpg",
+    "static/media/subjects.svg": "/static/media/subjects.013b9ea5daf1ce262cdf1faf054c2b50.svg",
+    "static/media/kletech.jpg": "/static/media/kletech.b75d8c50f2555284ec01.jpg",
+    "static/media/assignment.svg": "/static/media/assignment.bc61fe3453a587ff7d3028a4494ad169.svg",
+    "static/media/classroom.png": "/static/media/classroom.f472ff2cd754d14669f3.png",
+    "static/media/time.svg": "/static/media/time.4385c93898939eb79375d3cdc30644aa.svg",
+    "static/media/designlogin.jpg": "/static/media/designlogin.3cac939f195a9e698ba4.jpg",
+    "static/media/kle2.jpg": "/static/media/kle2.853b567f10e70e5e5533.jpg",
+    "index.html": "/index.html",
+    "main.a23ec6d6.css.map": "/static/css/main.a23ec6d6.css.map",
+    "main.78d7551e.js.map": "/static/js/main.78d7551e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a23ec6d6.css",
+    "static/js/main.78d7551e.js"
+  ]
+}
